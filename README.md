@@ -2,6 +2,11 @@
 
 Java ve PostgreSQL kullanılarak geliştirilmiş, terminal üzerinden çalışan bir kütüphane yönetim uygulaması.
 
+![Java](https://img.shields.io/badge/Java-21-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat&logo=apachemaven&logoColor=white)
+![JUnit](https://img.shields.io/badge/JUnit-4-25A162?style=flat&logo=junit5&logoColor=white)
+
 ## Özellikler
 
 - Kitapları listeleme, ekleme, silme, güncelleme ve arama
